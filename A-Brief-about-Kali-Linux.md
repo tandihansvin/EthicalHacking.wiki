@@ -20,7 +20,6 @@ Prerequisite:<br>
 1. Minimum 20 disk space for kali linux.<br>
 2. RAM for i386 and amd64 architectures, minimum: 1GB, recommended: 2GB or more <br>
 
-In this article, I'll show how to install kali linux on VirtualBox in windows. <br>
 Requirement: **VirtualBox**<br>
 for those who do not have VirtualBox, here's the link to download [(Download here)](https://www.virtualbox.org/wiki/Downloads) then install the VirtualBox on your windows PC.<br>
 Once you already have the VirtualBox, you can do the installation from this [guidance](http://www.wikigain.com/install-kali-linux-virtualbox-pc/)
