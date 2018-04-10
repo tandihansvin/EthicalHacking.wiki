@@ -2,7 +2,7 @@
 Some people might ask how censys.io work, which protocol and port are used, how frequent censys.io do the scanning. So, on this page, I will try to explain what I have found so far.
 
 ## How does censys.io work?
-It actually performs all IPv4 scans at least once a week and scan domains daily.
+It actually performs all IPv4 scans at lThe Censys Team uses several tools from the ZMap Project to perform scans including ZMap, ZGrab, ZTag, and ZDNS.east once a week and scan domains daily. If it found any changes, it will update its database.
 
 ## What does censys.io scan?
 1. **HTTP**. It scans TCP ports 80, 8080, and 8000 for HTTP hosts. But, when it meets a responsive host, it collects the root page and headers by issuing an HTTP 1.1 GET / request and follow HTTP redirects.
