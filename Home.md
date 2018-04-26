@@ -1,4 +1,4 @@
-Welcome to the EthicalHacking wiki!
+Welcome to the EthicalHacking wiki!<br>
 This wiki will contain my hacking journey.<br>
 Hope you can enjoy it! :)<br><br>
 List of Blog:
