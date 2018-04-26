@@ -1,4 +1,4 @@
-![censys.io](https://image.ibb.co/dT871c/censys.jpg)<br>
+![censys.io](https://github.com/tandihansvin/EthicalHacking/blob/master/3.%20How%20does%20censys.io%20work%3F/censys.jpg)<br>
 Some people might ask how censys.io work, which protocol and port are used, how frequent censys.io do the scanning. So, on this page, I will try to explain what I have found so far.
 
 ## How does censys.io work?
