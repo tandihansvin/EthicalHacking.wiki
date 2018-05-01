@@ -4,15 +4,15 @@ Netcat is sometimes abbreviated as "nc" and also as known as "swiss army knife" 
 ## Command Line Cheat Sheet
 usage: `nc [ option ] [ host ] [ port ]`<br><br>
 General Option:
-* Use IPv4 addressing: `nc -4 [ option ] [ host ] [ post ]`
-* Use IPv6 addressing: `nc -6 [ option ] [ host ] [ post ]`
-* UDP connection: `nc -u [ option ] [ host ] [ post ]`
-* Listen for an incoming connection: `nc -l [ option ] [ host ] [ post ]`
-* No DNS lookup: `nc -n [ option ] [ host ] [ post ]`
-* Use specific source port: `nc -p [ source port ] [ option ] [ host ] [ post ]`
-* Use source IP: `nc -s [ source IP ] [ option ] [ host ] [ post ]`
-* Set timeout: `nc -w [ timeout ] [ option ] [ host ] [ post ]`
-* Show verbose output: `nc -v [ option ] [ host ] [ post ]`
+* Use IPv4 addressing: `nc -4 [ option ] [ host ] [ port ]`
+* Use IPv6 addressing: `nc -6 [ option ] [ host ] [ port ]`
+* UDP connection: `nc -u [ option ] [ host ] [ port ]`
+* Listen for an incoming connection: `nc -l [ option ] [ host ] [ port ]`
+* No DNS lookup: `nc -n [ option ] [ host ] [ port ]`
+* Use specific source port: `nc -p [ source port ] [ option ] [ host ] [ port ]`
+* Use source IP: `nc -s [ source IP ] [ option ] [ host ] [ port ]`
+* Set timeout: `nc -w [ timeout ] [ option ] [ host ] [ port ]`
+* Show verbose output: `nc -v [ option ] [ host ] [ port ]`
 
 ## Exploring some usages
 ### 1. Port Scanner
