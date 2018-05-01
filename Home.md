@@ -6,6 +6,6 @@ List of Blog:
 2. How to find real IP behind cloudflare! [study case]
 3. How does censys.io work?
 4. Email Flowchart (SMTP & IMAP)
-5. Netcat and cool stuff within it
+5. Netcat & Some Example Usage
 6. Reverse shell {coming soon}
 7. Exploring DVWA {coming soon}
