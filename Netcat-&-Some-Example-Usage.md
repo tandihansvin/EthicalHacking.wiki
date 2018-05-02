@@ -26,4 +26,3 @@ Let say that we want to transfer a file from Computer A to Computer B. Either bo
 * On Computer A: `netcat -vlp [unused port] < [file name]`
 * On Computer B: `netcat [ X ] [ Y ] > [file name]` <br>
 where X is IP of computer A, and Y is port that being used by computer A to transfer the file.
-### 3. Crafting an Email
