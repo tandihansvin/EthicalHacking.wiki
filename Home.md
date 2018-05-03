@@ -18,5 +18,5 @@ List of Blog:
 4. Email Flowchart (SMTP & IMAP)
 5. Netcat & Some Example Usage
 6. Reverse Shell
-7. Dirty Cow
+7. Dirty COW
 8. Exploring DVWA {coming soon}
