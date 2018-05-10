@@ -19,4 +19,4 @@ List of Blog:
 5. Netcat & Some Example Usage
 6. Reverse Shell
 7. Dirty COW
-8. Exploring DVWA {coming soon}
+8. Installing DVWA on DigitalOcean
