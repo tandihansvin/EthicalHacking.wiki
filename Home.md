@@ -20,3 +20,4 @@ List of Blog:
 6. Reverse Shell
 7. Dirty COW
 8. Installing DVWA on DigitalOcean
+9. SQL Injection
