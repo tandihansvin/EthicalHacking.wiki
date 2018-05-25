@@ -22,4 +22,6 @@ the default site (apache default site) and last thing is just restart your apach
 `systemctl restart apache2`<br>
 ### 4. Configuring DVWA
 First, find your database password and copy it! Usually in DigitalOcean, it will be stored in `~/.digitalocean_password`. Open the `/var/www/DVWA-master/config` directory. Afterward, copy `cp config.inc.php.dist config.inc.php` or just rename the file `mv config.inc.php.dist config.inc.php`. Lastly, just paste your database password on `config.inc.php`.<br>
-![](https://github.com/tandihansvin/EthicalHacking/blob/master/8.%20Installing%20DVWA%20on%20DigitalOcean/4.jpg)
+![](https://github.com/tandihansvin/EthicalHacking/blob/master/8.%20Installing%20DVWA%20on%20DigitalOcean/4.jpg)<br>
+## Proof:
+![](https://github.com/tandihansvin/EthicalHacking/blob/master/8.%20Installing%20DVWA%20on%20DigitalOcean/5.jpg)
