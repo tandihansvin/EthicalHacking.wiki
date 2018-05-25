@@ -7,7 +7,7 @@ The most crucial thing of tunneling a protocol is to allow an unknown(not provid
 ## Demonstration
 Goal: Forwarding packets using ssh tunnel.<br>
 Idea:<br>
-![](https://github.com/tandihansvin/EthicalHacking/blob/master/10.%20Protocol%20Tunneling/5.jpg)
+![](https://github.com/tandihansvin/EthicalHacking/blob/master/10.%20Protocol%20Tunneling/5.jpg)<br>
 Your current IP.<br>
 ![](https://github.com/tandihansvin/EthicalHacking/blob/master/10.%20Protocol%20Tunneling/1.jpg)<br>
 Creating ssh tunnel.<br>
