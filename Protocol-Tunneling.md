@@ -16,3 +16,5 @@ Set up your browser to create socks proxy using our ssh tunnel.
 ![](https://github.com/tandihansvin/EthicalHacking/blob/master/10.%20Protocol%20Tunneling/3.jpg)<br>
 Your IP has changed.<br>
 ![](https://github.com/tandihansvin/EthicalHacking/blob/master/10.%20Protocol%20Tunneling/4.jpg)<br>
+
+Thanks to [@anakaiti](/anakaiti) for help to understand this topic.
