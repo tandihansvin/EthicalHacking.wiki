@@ -21,4 +21,4 @@ List of Blog:
 7. Dirty COW
 8. Installing DVWA on DigitalOcean
 9. SQL Injection
-10. Protocol Tunneling {on progress}
+10. Protocol Tunneling
