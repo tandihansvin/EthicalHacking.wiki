@@ -22,4 +22,4 @@ Next, there will be 2 possibilities happened.<br>
 5. Now, the message is transfered to receiver Mail Delivery Agent. The message will be stored in this server.
 6. With IMAP protocol, the receiver can manipulate the emails on the server as in the local computer.
 
-Thanks to @anakaiti for the idea.
+Thanks to [@anakaiti](/anakaiti) for the idea.
