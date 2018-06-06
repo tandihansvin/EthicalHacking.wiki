@@ -26,7 +26,7 @@ Let say that we want to transfer a file from Computer A to Computer B. Either bo
 * On Computer A: `netcat -vlp [unused port] < [file name]`
 * On Computer B: `netcat [ X ] [ Y ] > [file name]` <br>
 where X is IP of computer A, and Y is port that is used by computer A to transfer the file.
-### 4. Sending Email
+### 4. Crafting an Email
 Is it possible to send email even though your computer does not have any email client installed? Of course yes, as long as there is netcat on your computer. In order to do this, netcat is used to stream a message to port 25 of a mail server. Here's some steps that we should process:
 #### Step 1: Established a connection to a mail server
 ![establised a connection](https://github.com/tandihansvin/EthicalHacking/blob/master/5.%20Netcat%20and%20cool%20stuff%20within%20it/2.jpg)
